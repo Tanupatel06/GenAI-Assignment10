@@ -7,7 +7,7 @@ students = {
     'Subject': ['Math', 'Math', 'Science', 'Science', 'Math']
 }
 
-# Convert dictionary into DataFrame
+# Convert dictionary into DataFrames
 df = pd.DataFrame(students)
 
 # Print complete DataFrame
